@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Help Desk Appointment Booking Form for CWA">
+        <meta name="keywords" content="CWA, Help Desk, Appointment, Booking Form">
+        <meta name="author" content="Ngai Jun Min">
+        <title>CWA Help Desk Appointment</title>
+    </head>
+
+<body>
+    <header>
+    <a href="http://www.swin.edu.au">
+            <img src="swin_logo.png" alt="Swinburne Logo" width="150">
+    </a>
+</header>
+    <h1>CWA Help Desk Appointment</h1>
+    <p>The Help Desk is located in ATC620. Open 10:30 to 19:00 Monday to Friday</p>
+    <p>Check Blackboard for when CWA tutors will be there</p>
+    <fieldset>
+        <form action="#" method="post">
+        <legend>Student Details</legend>
+
+                <label for="StudentID">Student ID: </label>
+                <input type="text" name="StudentID" id="StudentID"
+                pattern="[0-9]{7,10}"
+                placeholder="7-10 digits"
+                required
+                minlength="7"
+                maxlength="10">
+                <br></br>
+                
+                <label for="GivenName">Given Name: </label>
+                <input type="text" name="GivenName" id="GivenName"
+                pattern="[A-Za-z]+"
+                maxlength="15"
+                required>
+
+                <label for="FamilyName">Family Name: </label>
+                <input type="text" name="FamilyName" id="FamilyName"
+                pattern="[A-Za-z]+"
+                maxlength="15"
+                required>
+    </fieldset>
+    <fieldset>
+        <legend>Your Unit</legend>
+        <p>
+              
+				<input type="radio" name="unit" id="10011" value="1" required>
+                <label for ="cos10011"> COS10011 </label>
+
+				<input type="radio" name="unit" id="60004" value="4" >
+                <label for="cos60004"> COS60004 </label>
+
+				<input type="radio" name="unit" id="60007" value="7" >
+                <label for="cos60007"> COS60007 </label>
+
+        </p>
+
+        <p>
+            <label for ="tutor"> Your Tutor </label>    
+            <select id="tutor" name="tutor" required>
+                <option value="none" selected>--Please Select--</option>
+                <option value="Mr Hong">Mr Hong</option>
+                <option value="Mr Han">Mr Han</option>
+                <option value="Ms Daisy">Ms Daisy</option>
+                <option value="Ms Lee">Ms Lee</option>       
+            </select> 
+        </p>
+
+    </fieldset>
+    <fieldset>
+        <legend>Issue</legend>
+        <p>
+              
+			<input type="checkbox" name="things[]" id="html" value="html" checked>
+            <label for="loc">HTML </label>
+
+            <input type="checkbox" name="things[]" id="css" value="css`">
+            <label for="loc">CSS </label>
+        	
+            <input type="checkbox" name="things[]" id="js" value="javas">
+            <label for="loc">JavaScript </label>
+
+            <input type="checkbox" name="things[]" id="PHP" value="PHP">
+            <label for="loc">PHP </label>
+        	
+            <input type="checkbox" name="things[]" id="sql" value="mysql">
+            <label for="loc">MySQL </label>
+        
+        </p>
+
+        <p>
+            <label> Description of issue:
+             <label for="issue">Description of Issue</label><br>
+				<textarea id="issue" name="issue" rows="5" cols="40" placeholder="Write description of your problem here..."></textarea>
+				</textarea>
+            </label>
+
+        </p>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Preferred Date/Time</legend>
+        		<p><label>Date
+			<input type="date" name="bday" />
+			</label></p>
+			<p><label>Time</label>
+			<input type="time"
+			name="starttime" />
+			</label></p>
+
+    </fieldset>
+    <p>
+    <input type="submit" value="Submit now">
+    <input type="reset" value="Reset all">
+</body>
+</form>
+</html>
